@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Browse MJ Group's network of filling stations across Pakistan. Find Shell, PSO, and Yasin fuel stations near you.">
+    <meta name="keywords"
+        content="fuel station locations, filling stations Pakistan, PSO stations, Shell stations, find fuel near me">
+    <title>Our Filling Stations - MJ Group</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/logo/favicon.svg">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+</head>
+
+<body>
+
+    <!-- ============================================
+       NAVIGATION BAR
+       ============================================ -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-brand">
+                <img src="assets/images/logo/logo.svg" alt="MJ Group" style="height: 40px;">
+            </a>
+
+            <div class="navbar-menu">
+                <a href="index.html">Home</a>
+                <a href="stations.html">Stations</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="navbar-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============================================
+       PAGE HEADER
+       ============================================ -->
+    <section style="
+    background: var(--gradient-primary);
+    padding: 140px 20px 80px;
+    text-align: center;
+  ">
+        <div class="container">
+            <h1 class="animate-fade-in-down">Our Filling Stations</h1>
+            <p style="
+        font-size: 1.125rem;
+        color: var(--color-gray-300);
+        max-width: 600px;
+        margin: 0 auto;
+      ">
+                Find your nearest MJ Group filling station across Pakistan
+            </p>
+        </div>
+    </section>
+
+    <!-- ============================================
+       SEARCH & FILTERS
+       ============================================ -->
+    <section class="section bg-dark">
+        <div class="container">
+            <!-- Search Bar -->
+            <div style="margin-bottom: 2rem;">
+                <input type="text" id="stationSearch" class="form-input"
+                    placeholder="Search by station name, city, or brand..."
+                    style="max-width: 600px; margin: 0 auto; display: block;">
+            </div>
+
+            <!-- Filter Buttons -->
+            <div style="
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-bottom: 2rem;
+      ">
+                <button class="btn btn-ghost filter-btn active" data-filter="all">
+                    All Stations
+                </button>
+                <button class="btn btn-ghost filter-btn" data-filter="pso">
+                    PSO
+                </button>
+                <button class="btn btn-ghost filter-btn" data-filter="shell">
+                    Shell
+                </button>
+
+            </div>
+
+            <!-- Results Count -->
+            <div style="text-align: center; margin-bottom: 2rem;">
+                <p id="resultsCount" style="color: var(--color-gray-400);"></p>
+            </div>
+
+            <!-- ============================================
+           STATIONS GRID
+           ============================================ -->
+            <div class="grid grid-3" style="gap: 2rem;">
+
+                <!-- Station 1: Tawakal PSO -->
+                <div class="station-card scroll-animate" data-name="Tawakal Filling Station" data-brand="pso"
+                    data-city="Gujranwala">
+                    <div style="overflow: hidden;">
+                        <img src="assets/images/stations/pso-tawakal.png" alt="Tawakal Filling Station"
+                            class="station-card-image">
+                    </div>
+
+                    <div class="station-card-body">
+                        <div class="station-card-header">
+                            <h3 class="station-card-title">Tawakal Filling Station</h3>
+                            <span class="badge badge-pso">PSO</span>
+                        </div>
+
+                        <div class="station-card-info">
+                            <div class="station-card-info-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                <span>Gujranwala</span>
+                            </div>
+
+                            <div class="station-card-info-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                                    <path d="M2 17l10 5 10-5"></path>
+                                    <path d="M2 12l10 5 10-5"></path>
+                                </svg>
+                                <span>Gujranwala to Sheikhupura Road, Kohlowala</span>
+                            </div>
+
+                            <div class="station-card-info-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                    </path>
+                                </svg>
+                                <span>0328-7788844</span>
+                            </div>
+                        </div>
+
+                        <a href="station-detail.html?id=tawakal-pso" class="btn btn-primary" style="width: 100%;">
+                            View Details
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Station 2: Shell Gujranwala -->
+                <div class="station-card scroll-animate" data-name="Shell Gujranwala Filling Station" data-brand="shell"
+                    data-city="Gujranwala">
+                    <div style="overflow: hidden;">
+                        <img src="assets/images/stations/shell_17.jpeg" alt="Shell Gujranwala"
+                            class="station-card-image">
+                    </div>
+
+                    <div class="station-card-body">
+                        <div class="station-card-header">
+                            <h3 class="station-card-title">Shell Gujranwala</h3>
+                            <span class="badge badge-shell">Shell</span>
+                        </div>
+
+                        <div class="station-card-info">
+                            <div class="station-card-info-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                <span>Gujranwala</span>
+                            </div>
+
+                            <div class="station-card-info-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                                    <path d="M2 17l10 5 10-5"></path>
+                                    <path d="M2 12l10 5 10-5"></path>
+                                </svg>
+                                <span>Adjacent to Super Asia Factory, GT Road</span>
+                            </div>
+
+                            <div class="station-card-info-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                    </path>
+                                </svg>
+                                <span>0300-5303178</span>
+                            </div>
+                        </div>
+
+                        <a href="station-detail.html?id=shell-gujranwala" class="btn btn-primary" style="width: 100%;">
+                            View Details
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Station 3: Yasin Sheikhupura -->
+                <div class="station-card scroll-animate" data-name="Yasin Filling Station" data-brand="shell"
+                    data-city="Sheikhupura">
+                    <div style="overflow: hidden;">
+                        <img src="assets/images/stations/shell_10.jpeg" alt="Yasin Filling Station"
+                            class="station-card-image">
+                    </div>
+
+                    <div class="station-card-body">
+                        <div class="station-card-header">
+                            <h3 class="station-card-title">Yasin Filling Station</h3>
+                            <span class="badge badge-shell">Shell</span>
+                        </div>
+
+                        <div class="station-card-info">
+                            <div class="station-card-info-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                <span>Sheikhupura</span>
+                            </div>
+
+                            <div class="station-card-info-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                                    <path d="M2 17l10 5 10-5"></path>
+                                    <path d="M2 12l10 5 10-5"></path>
+                                </svg>
+                                <span>Opposite Punjab College Sheikhupura</span>
+                            </div>
+
+                            <div class="station-card-info-item">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                    </path>
+                                </svg>
+                                <span>03005303178</span>
+                            </div>
+                        </div>
+
+                        <a href="station-detail.html?id=yasin-sheikhupura" class="btn btn-primary" style="width: 100%;">
+                            View Details
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+       CTA SECTION
+       ============================================ -->
+    <section class="section" style="background: var(--gradient-primary);">
+        <div class="container">
+            <div style="text-align: center;">
+                <h2 class="scroll-animate">Can't Find What You're Looking For?</h2>
+                <p class="scroll-animate" style="
+          color: var(--color-gray-300);
+          max-width: 600px;
+          margin: 0 auto 2rem;
+          font-size: 1.125rem;
+        ">
+                    Contact us for more information about our filling stations
+                </p>
+                <a href="contact.html" class="btn btn-primary btn-lg">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+       FOOTER
+       ============================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>MJ <span style="color: var(--color-accent-yellow);">GROUP</span></h4>
+                    <p style="color: var(--color-gray-400); margin-bottom: 1rem;">
+                        Trusted multi-brand filling stations network across Pakistan.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="stations.html">Stations</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Quality Fuel</a></li>
+                        <li><a href="#">Oil Change</a></li>
+                        <li><a href="#">Car Wash</a></li>
+                        <li><a href="#">Tyre Service</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li style="color: var(--color-gray-400);">Head Office: Gujranwala to Sheikhupura Road, Kohlowala
+                        </li>
+                        <li><a href="tel:+923287788844">+92 328 7788844</a></li>
+                        <li><a href="mailto:Miang.oiltraders@gmail.com">Miang.oiltraders@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 MJ Group. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/filters.js"></script>
+
+</body>
+
+</html>

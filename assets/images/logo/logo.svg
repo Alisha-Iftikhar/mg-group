@@ -1,0 +1,25 @@
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background gradient circle -->
+  <defs>
+    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f59e0b;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="blueGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2563eb;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1d4ed8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Icon background circle -->
+  <circle cx="30" cy="30" r="28" fill="url(#blueGradient)"/>
+  
+  <!-- MJ letters in circle -->
+  <text x="30" y="42" font-family="'Poppins', sans-serif" font-size="28" font-weight="900" fill="#fbbf24" text-anchor="middle">MJ</text>
+  
+  <!-- GROUP text -->
+  <text x="70" y="38" font-family="'Poppins', sans-serif" font-size="32" font-weight="900" fill="#ffffff">GROUP</text>
+  
+  <!-- Tagline -->
+  <text x="70" y="52" font-family="'Inter', sans-serif" font-size="8" font-weight="400" fill="#9ca3af" letter-spacing="1">FUEL STATIONS NETWORK</text>
+</svg>
